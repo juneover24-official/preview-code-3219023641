@@ -1,7 +1,7 @@
 {
   "qq_number": "3219023641",
   "group_number": "812785353",
-  "updated_at": "2026-12-05T03:41:24+00:00",
+  "updated_at": "2026-12-05T03:41:31+00:00",
   "skins": [
     {
       "name": "小虞酸莓烙印",
@@ -242,6 +242,12 @@
       "file": "小虞杀死春天27融.bdi",
       "thumb": "小虞杀死春天27融.bdi_py_26_light_thumb.png",
       "full": "小虞杀死春天27融.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "名字不建议加多余的符号",
+      "file": "小虞灰粉是奶油的颜色.bds",
+      "thumb": "小虞灰粉是奶油的颜色.bds_py_26_light_thumb.png",
+      "full": "小虞灰粉是奶油的颜色.bds_py_26_light_thumb.png"
     }
   ]
 }
