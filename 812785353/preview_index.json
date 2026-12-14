@@ -1,7 +1,7 @@
 {
   "qq_number": "3219023641",
   "group_number": "812785353",
-  "updated_at": "2026-12-14T06:15:59+00:00",
+  "updated_at": "2026-12-14T06:16:07+00:00",
   "skins": [
     {
       "name": "小虞酸莓烙印",
@@ -242,12 +242,6 @@
       "file": "小虞小餐布奶瓶.bds",
       "thumb": "小虞小餐布奶瓶.bds_py_26_light_thumb.png",
       "full": "小虞小餐布奶瓶.bds_py_26_light_thumb.png"
-    },
-    {
-      "name": "乐妍底包",
-      "file": "小虞小餐布天使.bdi",
-      "thumb": "小虞小餐布天使.bdi_py_26_light_thumb.png",
-      "full": "小虞小餐布天使.bdi_py_26_light_thumb.png"
     }
   ]
 }
